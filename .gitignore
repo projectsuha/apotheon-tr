@@ -10,3 +10,6 @@ bin/
 obj/
 node_modules/
 __pycache__/
+
+payload/
+*.nsh

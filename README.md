@@ -1,9 +1,16 @@
-# apotheon-tr
+# Apotheon Türkçe Yama
 
-Apotheon (Alientrap, 2015) için gayriresmi Türkçe çeviri (hayran yaması).
+**Apotheon** (Alientrap, 2015) için gayriresmi Türkçe çeviri — hayran yaması.
+*Unofficial Turkish fan translation of Apotheon.*
+
+Oyunun tamamı Türkçe: diyaloglar, eşya ve görev metinleri, harita, ipuçları,
+menüler ve açılış videosu altyazıları. Fontlara Türkçe harfler (ç ğ ı İ ö ş ü) eklendi.
+Steam sürümünde denendi.
 
 Bu depoda **oyun dosyası yoktur**: yalnızca çeviri metinleri ve yamayı üreten
 betikler bulunur. Yamayı üretmek için oyunun kendi kopyanız gerekir.
+
+Anahtar kelimeler: Apotheon Türkçe yama, Apotheon Türkçe çeviri, Apotheon Turkish patch.
 
 ## Ne çevrildi
 

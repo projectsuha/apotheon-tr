@@ -1,0 +1,12 @@
+# Oyun dosyalari ve derleme ciktilari depoya girmez
+*.xnb
+*.xnb.orig
+*.exe
+*.dll
+*.wmv
+*.png
+*.zip
+bin/
+obj/
+node_modules/
+__pycache__/

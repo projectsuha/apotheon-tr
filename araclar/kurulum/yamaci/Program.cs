@@ -34,8 +34,8 @@ int Main2(){
   }
   if(hatalar.Count>0){
     Console.WriteLine("HATA: Su dosyalar beklenen orijinal surumle eslesmiyor, hicbir sey degistirilmedi:");
-    foreach(var h in hatalar.Take(20)) Console.WriteLine("  "+h);
-    if(hatalar.Count>20) Console.WriteLine("  ... ve "+(hatalar.Count-20)+" dosya daha");
+    foreach(var h in hatalar) Console.WriteLine("  "+h);
+    Console.WriteLine("Toplam "+hatalar.Count+" dosya.");
     Console.WriteLine("Steam'de oyunun dosya butunlugunu dogrulayip tekrar deneyin.");
     return 1;
   }

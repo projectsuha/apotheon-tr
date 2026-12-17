@@ -12,6 +12,17 @@ betikler bulunur. Yamayı üretmek için oyunun kendi kopyanız gerekir.
 
 Anahtar kelimeler: Apotheon Türkçe yama, Apotheon Türkçe çeviri, Apotheon Turkish patch.
 
+## İndir ve kur
+
+1. [Releases](https://github.com/projectsuha/apotheon-tr/releases/latest) sayfasından **ApotheonTR-Kurulum-1.1.zip** dosyasını indirin ve açın.
+2. Oyunu kapatın, **ApotheonTR-Kurulum-1.1.exe**'yi çalıştırın. Kurulum Steam'deki oyun klasörünü kendisi bulur.
+   Dosya imzasız olduğu için Windows SmartScreen uyarı verebilir: *Ek bilgi → Yine de çalıştır*.
+3. Kaldırmak için: Denetim Masası → Programlar → *Apotheon Türkçe Yama* ya da oyun klasöründeki `ApotheonTR-Kaldir.exe`.
+
+Kurulum **oyun dosyası içermez**; bilgisayarınızdaki orijinal dosyaları doğrular, çeviriyi onların üzerine uygular ve
+orijinalleri `.orig` olarak saklar. Dosyalar beklenen sürümle eşleşmezse hiçbir şeyi değiştirmeden durur.
+Steam sürümü (Windows) ile denenmiştir. Ayrıntılar: [`araclar/kurulum/OKUBENI.md`](araclar/kurulum/OKUBENI.md).
+
 ## Ne çevrildi
 
 | Bölüm | Kaynak | Durum |
